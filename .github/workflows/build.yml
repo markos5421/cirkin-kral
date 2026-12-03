@@ -22,7 +22,7 @@ jobs:
 
       - name: Derle
         shell: cmd
-        run: msbuild oxware.sln /p:Configuration=Release /p:Platform=Win32 /m /nologo /verbosity:minimal
+        run: msbuild oxware.sln /p:Configuration=Release /p:Platform=x86 /m /nologo /verbosity:minimal
 
       - name: Artifact yukle
         uses: actions/upload-artifact@v4
